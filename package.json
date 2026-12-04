@@ -1,7 +1,7 @@
 {
     "name": "visualstudioplus",
-    "displayName": "Real visual studio+",
-    "description": "visual studio themes",
+    "displayName": "Visual Studio Themes (blue and dark)",
+    "description": "visual studio themes - light themes and blue themes, dark themes ",
     "publisher": "realvisualstudio",
     "version": "1.0.0",
     "engines": {

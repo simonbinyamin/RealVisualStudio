@@ -43,6 +43,9 @@ SOFTWARE.
 Name: Simon Binyamin
 Email: simon.m.binyamin@gmail.com 
 
+if you like our work you can help with a donation
+PayPal.Me/realvisualstudio
+
 
 ### Real Visual Studio screenshot
 
