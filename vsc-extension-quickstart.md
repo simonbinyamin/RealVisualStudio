@@ -1,10 +1,19 @@
-# Welcome to Real Visual Studio
+## Welcome to Real Visual Studio
 
-## Real Visual Studio screenshot
 
-![alt text](icons/visualstudio.png)
+### Available themes
 
-## MIT License
+Open the Color Theme picker (`Ctrl+Shift+P`, then **Preferences: Color Theme**) to choose a theme:
+
+- **Real Visual Studio - Sulaymaniyah Blue**
+- **Real Visual Studio - Erbil Terminal**
+- **Real Visual Studio - Timeless Basra**
+
+- **Real Visual Studio Hit**
+- **Real Visual Studio Ramadi**
+
+### MIT License
+
 ```
 Copyright (c) .NET Foundation and Contributors
 All Rights Reserved
@@ -28,33 +37,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### 1. Download Real c# autocomplete
-
-Search in the market for 'Real C# autocomplete'
-
-or 
-
-```
-ext install RealVisualStudio.realautocomplete
-```
-
-### 2. Activate Real c# autocomplete
-
-```
-ctrl + Shift + P
-Search: real csharp
-Choose: real-csharp-autocomplete
-```
-
-
-### 3. Open settings.json
-
-```
-type:
-Install-RealVisualStudioSettings
-```
-
-## Developer
+ 
+### Developer
 
 Name: Simon Binyamin
-Email: simon.m.binyamin@gmail.com
+Email: simon.m.binyamin@gmail.com 
+
+if you like our work you can help with a donation
+PayPal.Me/realvisualstudio
+
+
+### Real Visual Studio screenshot
+
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/2.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/4.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/3.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/5.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/1.png)
