@@ -5,7 +5,12 @@
 
 Open the Color Theme picker (`Ctrl+Shift+P`, then **Preferences: Color Theme**) to choose a theme:
 
-- **Real Visual Studio - Sulaymaniyah Blue**, **Real Visual Studio - Erbil Terminal**, and **Real Visual Studio - Timeless Basra**
+- **Real Visual Studio - Sulaymaniyah Blue**
+- **Real Visual Studio - Erbil Terminal**
+- **Real Visual Studio - Timeless Basra**
+
+- **Real Visual Studio Hit**
+- **Real Visual Studio Ramadi**
 
 ### MIT License
 
@@ -42,4 +47,7 @@ Email: simon.m.binyamin@gmail.com
 ### Real Visual Studio screenshot
 
 ![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/2.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/4.png)
 ![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/3.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/5.png)
+![alt text](https://github.com/simonbinyamin/RealVisualStudio/raw/master/icons/1.png)
